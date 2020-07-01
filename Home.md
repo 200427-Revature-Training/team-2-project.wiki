@@ -21,14 +21,19 @@ View Environment Setup Page
 * GET ~/employees/posts = get all postickets as an array of JSON objects.
 ## 
 * GET ~/employees/posts/{statusId} = gets all posts with a ticket_status whose id# matches the path variable.
+
 * GET ~/administrators/recent = get all postickets with a ticket_status of 1 as an array of JSON objects.
+
 * * ((Get ~/administrators/recent returns the same results as GET ~/employees/post/1 ))
+
 * GET ~/administrators/accepted = get all postickets with a ticket_status of 2 as an array of JSON objects.
+
 * * ((GET ~/administrators/accepted returns the same results as GET ~/employees/post/2 ))
 ## 
 * GET ~/posticket/{id} = get a posticket by its card_id and returns it as a JSON object.
 ## 
 * GET ~/user/id/{id} = retrieves a single user whose id matches the path variable.
+
 * * (getUserById is used internally by the server. leaving an endpoint so that the functionality is available if client needs it)
 ## 
 * GET ~/login = authorization endpoint. expects username and userpass. Returns user data as JSON object if valid username/userpass combination. Currently returns nothing if combination is invalid.
