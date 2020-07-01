@@ -13,12 +13,15 @@ Server
 _Functioning Endpoints List:_
 
 GET /administrators/replies = get all replies as an array of JSON objects.
+
 GET /administrators/all-tickets = get all postickets as an array of JSON objects.
 
 GET /posticket/{id} = get a posticket by its card_id and returns it as a JSON object.
 
 GET /employees/replies = get all replies as an array of JSON objects.
+
 GET /employees/posts = get all posts as an array of JSON objects.
+
 GET /employees/posts/{statusId} = gets all posts with a ticket_status whose id# matches the path variable.
 
 
