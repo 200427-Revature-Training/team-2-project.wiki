@@ -12,12 +12,9 @@ Server
 
 _Functioning Endpoints List:_
 
-GET ~/administrators/replies = get all replies as an array of JSON objects.
-
-GET ~/employees/replies = get all replies as an array of JSON objects.
-
-
-GET ~/administrators/all = get all postickets as an array of JSON objects.
+* GET ~/administrators/replies = get all replies as an array of JSON objects.
+* GET ~/employees/replies = get all replies as an array of JSON objects.
+* GET ~/administrators/all = get all postickets as an array of JSON objects.
 
 GET ~/employees/posts = get all postickets as an array of JSON objects.
 
