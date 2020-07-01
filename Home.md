@@ -13,20 +13,17 @@ Server
 _Functioning Endpoints List:_
 
 * GET ~/administrators/replies = get all replies as an array of JSON objects.
+
 * GET ~/employees/replies = get all replies as an array of JSON objects.
+
 * GET ~/administrators/all = get all postickets as an array of JSON objects.
 
-GET ~/employees/posts = get all postickets as an array of JSON objects.
+* GET ~/employees/posts = get all postickets as an array of JSON objects.
 
-
-GET ~/employees/posts/{statusId} = gets all posts with a ticket_status whose id# matches the path variable.
-
-GET ~/administrators/recent = get all postickets with a ticket_status of 1 as an array of JSON objects.
-
+* GET ~/employees/posts/{statusId} = gets all posts with a ticket_status whose id# matches the path variable.
+* GET ~/administrators/recent = get all postickets with a ticket_status of 1 as an array of JSON objects.
 ((Get ~/administrators/recent returns the same results as GET ~/employees/post/1 ))
-
-GET ~/administrators/accepted = get all postickets with a ticket_status of 2 as an array of JSON objects.
-
+* GET ~/administrators/accepted = get all postickets with a ticket_status of 2 as an array of JSON objects.
 ((GET ~/administrators/accepted returns the same results as GET ~/employees/post/2 ))
 
 
