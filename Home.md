@@ -9,6 +9,8 @@ View Environment Setup Page
 
 Server
 --------------
+
+_Functioning Endpoints List:_
 GET /administrators/replies = get all replies as an array of JSON objects.
 GET /administrators/all-tickets = get all postickets as an array of JSON objects.
 
