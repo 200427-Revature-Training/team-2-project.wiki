@@ -18,6 +18,10 @@ _Functioning Endpoints List:_
 
 * GET ~/administrators/all = get all postickets as an array of JSON objects.
 
+
+
+
+
 * GET ~/employees/posts = get all postickets as an array of JSON objects.
 
 * GET ~/employees/posts/{statusId} = gets all posts with a ticket_status whose id# matches the path variable.
