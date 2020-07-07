@@ -1,3 +1,6 @@
+#Shutting down the EC2s. Remember to reconfigure to localhost if you download the client app to tinker with it in the future.
+
+
 # Welcome to the team-2-project wiki!
 
 ## Client
